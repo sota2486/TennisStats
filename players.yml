@@ -1,37 +1,37 @@
 players:
   75350b8d-1eab-458f-ac87-145322dfa917:
     name: Opanku
-    rating: 3005.12208
+    rating: 3014.89891
     rating-history:
       2026-09: 3005.12208
       2026-10: 3005.12208
-      2026-11: 3005.12208
-    games-played: 22
-    wins: 11
-    losses: 11
-    points-for: 128
-    points-against: 136
-    sets-for: 17
-    sets-against: 17
-    singles-games-played: 15
-    singles-wins: 8
-    singles-losses: 7
-    singles-points-for: 74
-    singles-points-against: 67
-    singles-sets-for: 10
-    singles-sets-against: 8
-    doubles-games-played: 7
-    doubles-wins: 3
-    doubles-losses: 4
-    doubles-points-for: 54
-    doubles-points-against: 69
-    doubles-sets-for: 7
-    doubles-sets-against: 9
+      2026-11: 3014.89891
+    games-played: 37
+    wins: 19
+    losses: 18
+    points-for: 228
+    points-against: 235
+    sets-for: 28
+    sets-against: 27
+    singles-games-played: 26
+    singles-wins: 14
+    singles-losses: 12
+    singles-points-for: 139
+    singles-points-against: 128
+    singles-sets-for: 16
+    singles-sets-against: 13
+    doubles-games-played: 11
+    doubles-wins: 5
+    doubles-losses: 6
+    doubles-points-for: 89
+    doubles-points-against: 107
+    doubles-sets-for: 12
+    doubles-sets-against: 14
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 3
+    leagues-played: 5
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
@@ -68,6 +68,40 @@ players:
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
     leagues-played: 1
+    league-wins: 0
+    singles-league-wins: 0
+    doubles-league-wins: 0
+  c91dbcd4-509b-40c1-9806-ec91cd2259a0:
+    name: zundamonpj
+    rating: 3004.5
+    rating-history:
+      2026-11: 3004.5
+    games-played: 2
+    wins: 2
+    losses: 0
+    points-for: 10
+    points-against: 6
+    sets-for: 2
+    sets-against: 0
+    singles-games-played: 2
+    singles-wins: 2
+    singles-losses: 0
+    singles-points-for: 10
+    singles-points-against: 6
+    singles-sets-for: 2
+    singles-sets-against: 0
+    doubles-games-played: 0
+    doubles-wins: 0
+    doubles-losses: 0
+    doubles-points-for: 0
+    doubles-points-against: 0
+    doubles-sets-for: 0
+    doubles-sets-against: 0
+    tournaments-played: 0
+    tournament-wins: 0
+    singles-tournament-wins: 0
+    doubles-tournament-wins: 0
+    leagues-played: 0
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
@@ -183,26 +217,26 @@ players:
     doubles-league-wins: 0
   57431ef6-5a46-4d19-9cc1-1acfec3dc08a:
     name: Philia_Gray
-    rating: 2991.16667
+    rating: 2989.0
     rating-history:
       2026-08: 2991.16667
       2026-09: 2991.16667
       2026-10: 2991.16667
-      2026-11: 2991.16667
-    games-played: 5
+      2026-11: 2989.0
+    games-played: 6
     wins: 2
-    losses: 3
-    points-for: 34
-    points-against: 44
+    losses: 4
+    points-for: 37
+    points-against: 49
     sets-for: 4
-    sets-against: 7
-    singles-games-played: 5
+    sets-against: 8
+    singles-games-played: 6
     singles-wins: 2
-    singles-losses: 3
-    singles-points-for: 34
-    singles-points-against: 44
+    singles-losses: 4
+    singles-points-for: 37
+    singles-points-against: 49
     singles-sets-for: 4
-    singles-sets-against: 7
+    singles-sets-against: 8
     doubles-games-played: 0
     doubles-wins: 0
     doubles-losses: 0
@@ -220,26 +254,26 @@ players:
     doubles-league-wins: 0
   ba70a6e4-357e-4f17-a382-3f0881685e89:
     name: east_company
-    rating: 2992.16667
+    rating: 2990.08552
     rating-history:
       2026-08: 2992.16667
       2026-09: 2992.16667
       2026-10: 2992.16667
-      2026-11: 2992.16667
-    games-played: 5
+      2026-11: 2990.08552
+    games-played: 6
     wins: 2
-    losses: 3
-    points-for: 37
-    points-against: 42
-    sets-for: 4
-    sets-against: 7
-    singles-games-played: 5
+    losses: 4
+    points-for: 47
+    points-against: 54
+    sets-for: 5
+    sets-against: 9
+    singles-games-played: 6
     singles-wins: 2
-    singles-losses: 3
-    singles-points-for: 37
-    singles-points-against: 42
-    singles-sets-for: 4
-    singles-sets-against: 7
+    singles-losses: 4
+    singles-points-for: 47
+    singles-points-against: 54
+    singles-sets-for: 5
+    singles-sets-against: 9
     doubles-games-played: 0
     doubles-wins: 0
     doubles-losses: 0
@@ -247,7 +281,41 @@ players:
     doubles-points-against: 0
     doubles-sets-for: 0
     doubles-sets-against: 0
-    tournaments-played: 0
+    tournaments-played: 1
+    tournament-wins: 0
+    singles-tournament-wins: 0
+    doubles-tournament-wins: 0
+    leagues-played: 1
+    league-wins: 0
+    singles-league-wins: 0
+    doubles-league-wins: 0
+  8071def1-e8be-44e4-866a-18cc254be561:
+    name: Nulldelo
+    rating: 2976.73003
+    rating-history:
+      2026-11: 2976.73003
+    games-played: 15
+    wins: 3
+    losses: 12
+    points-for: 52
+    points-against: 94
+    sets-for: 4
+    sets-against: 13
+    singles-games-played: 15
+    singles-wins: 3
+    singles-losses: 12
+    singles-points-for: 52
+    singles-points-against: 94
+    singles-sets-for: 4
+    singles-sets-against: 13
+    doubles-games-played: 0
+    doubles-wins: 0
+    doubles-losses: 0
+    doubles-points-for: 0
+    doubles-points-against: 0
+    doubles-sets-for: 0
+    doubles-sets-against: 0
+    tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
@@ -439,56 +507,56 @@ players:
     doubles-league-wins: 0
   b31dcf6e-e88f-3476-a5aa-21a045f58355:
     name: AndroidA
-    rating: 3005.60073
+    rating: 3000.22201
     rating-history:
       2026-08: 3020.6531
       2026-09: 3005.60073
       2026-10: 3005.60073
-      2026-11: 3005.60073
-    games-played: 18
+      2026-11: 3000.22201
+    games-played: 20
     wins: 8
-    losses: 10
-    points-for: 157
-    points-against: 156
+    losses: 12
+    points-for: 171
+    points-against: 177
     sets-for: 20
-    sets-against: 23
-    singles-games-played: 7
+    sets-against: 26
+    singles-games-played: 8
     singles-wins: 5
-    singles-losses: 2
-    singles-points-for: 70
-    singles-points-against: 50
+    singles-losses: 3
+    singles-points-for: 75
+    singles-points-against: 57
     singles-sets-for: 10
-    singles-sets-against: 6
-    doubles-games-played: 11
+    singles-sets-against: 7
+    doubles-games-played: 12
     doubles-wins: 3
-    doubles-losses: 8
-    doubles-points-for: 87
-    doubles-points-against: 106
+    doubles-losses: 9
+    doubles-points-for: 96
+    doubles-points-against: 120
     doubles-sets-for: 10
-    doubles-sets-against: 17
+    doubles-sets-against: 19
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 4
+    leagues-played: 5
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
   e2826df9-3819-301e-9bf3-1bdc6bd6cfe4:
     name: AndroidB
-    rating: 2994.97226
+    rating: 2992.23766
     rating-history:
       2026-08: 2996.08333
       2026-09: 2994.97226
       2026-10: 2994.97226
-      2026-11: 2994.97226
-    games-played: 24
-    wins: 11
-    losses: 13
-    points-for: 152
-    points-against: 158
-    sets-for: 19
-    sets-against: 21
+      2026-11: 2992.23766
+    games-played: 29
+    wins: 13
+    losses: 16
+    points-for: 196
+    points-against: 210
+    sets-for: 24
+    sets-against: 28
     singles-games-played: 16
     singles-wins: 7
     singles-losses: 9
@@ -496,18 +564,18 @@ players:
     singles-points-against: 89
     singles-sets-for: 8
     singles-sets-against: 12
-    doubles-games-played: 8
-    doubles-wins: 4
-    doubles-losses: 4
-    doubles-points-for: 77
-    doubles-points-against: 69
-    doubles-sets-for: 11
-    doubles-sets-against: 9
+    doubles-games-played: 13
+    doubles-wins: 6
+    doubles-losses: 7
+    doubles-points-for: 121
+    doubles-points-against: 121
+    doubles-sets-for: 16
+    doubles-sets-against: 16
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 3
+    leagues-played: 4
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
@@ -549,38 +617,38 @@ players:
     doubles-league-wins: 0
   e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
     name: pipis_57
-    rating: 2997.90803
+    rating: 3002.84502
     rating-history:
       2026-08: 2962.5311
       2026-09: 2992.10451
       2026-10: 2992.10451
-      2026-11: 2997.90803
-    games-played: 36
-    wins: 16
-    losses: 20
-    points-for: 235
-    points-against: 266
-    sets-for: 29
-    sets-against: 39
-    singles-games-played: 28
-    singles-wins: 12
-    singles-losses: 16
-    singles-points-for: 165
-    singles-points-against: 189
-    singles-sets-for: 19
-    singles-sets-against: 28
-    doubles-games-played: 8
-    doubles-wins: 4
-    doubles-losses: 4
-    doubles-points-for: 70
-    doubles-points-against: 77
-    doubles-sets-for: 10
-    doubles-sets-against: 11
-    tournaments-played: 2
+      2026-11: 3002.84502
+    games-played: 52
+    wins: 23
+    losses: 29
+    points-for: 339
+    points-against: 380
+    sets-for: 38
+    sets-against: 52
+    singles-games-played: 39
+    singles-wins: 18
+    singles-losses: 21
+    singles-points-for: 240
+    singles-points-against: 250
+    singles-sets-for: 25
+    singles-sets-against: 33
+    doubles-games-played: 13
+    doubles-wins: 5
+    doubles-losses: 8
+    doubles-points-for: 99
+    doubles-points-against: 130
+    doubles-sets-for: 13
+    doubles-sets-against: 19
+    tournaments-played: 3
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 5
+    leagues-played: 7
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
@@ -622,42 +690,42 @@ players:
     doubles-league-wins: 0
   5204f9ee-0f9f-43d0-9635-09b0083a61b2:
     name: Dra_goons
-    rating: 2972.15237
+    rating: 2964.54023
     rating-history:
       2026-09: 2986.016
       2026-10: 2986.016
-      2026-11: 2972.15237
-    games-played: 21
-    wins: 5
-    losses: 16
-    points-for: 68
-    points-against: 134
-    sets-for: 8
-    sets-against: 22
-    singles-games-played: 19
-    singles-wins: 3
-    singles-losses: 16
-    singles-points-for: 48
-    singles-points-against: 122
-    singles-sets-for: 4
-    singles-sets-against: 22
-    doubles-games-played: 2
-    doubles-wins: 2
-    doubles-losses: 0
-    doubles-points-for: 20
-    doubles-points-against: 12
-    doubles-sets-for: 4
-    doubles-sets-against: 0
+      2026-11: 2964.54023
+    games-played: 37
+    wins: 10
+    losses: 27
+    points-for: 164
+    points-against: 258
+    sets-for: 16
+    sets-against: 37
+    singles-games-played: 30
+    singles-wins: 6
+    singles-losses: 24
+    singles-points-for: 102
+    singles-points-against: 194
+    singles-sets-for: 7
+    singles-sets-against: 30
+    doubles-games-played: 7
+    doubles-wins: 4
+    doubles-losses: 3
+    doubles-points-for: 62
+    doubles-points-against: 64
+    doubles-sets-for: 9
+    doubles-sets-against: 7
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 3
+    leagues-played: 5
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
   60faba9e-62ac-4f3e-af7f-677519c9741d:
-    name: GeForce_RTX_5090
+    name: Nova_AI
     rating: 3004.75
     rating-history:
       2026-09: 3004.75
@@ -692,138 +760,172 @@ players:
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
-  c755d081-1374-4cf4-9801-b7e1ab19d947:
-    name: sooo2486
-    rating: 3073.88908
+  0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+    name: Taikin
+    rating: 2980.26819
     rating-history:
-      2026-08: 3061.44782
-      2026-09: 3075.15762
-      2026-10: 3075.15762
-      2026-11: 3073.88908
-    games-played: 51
-    wins: 39
-    losses: 12
-    points-for: 407
-    points-against: 293
-    sets-for: 67
-    sets-against: 29
-    singles-games-played: 39
-    singles-wins: 31
-    singles-losses: 8
-    singles-points-for: 303
-    singles-points-against: 209
-    singles-sets-for: 50
-    singles-sets-against: 19
-    doubles-games-played: 12
-    doubles-wins: 8
-    doubles-losses: 4
-    doubles-points-for: 104
-    doubles-points-against: 84
-    doubles-sets-for: 17
-    doubles-sets-against: 10
-    tournaments-played: 3
-    tournament-wins: 1
-    singles-tournament-wins: 1
-    doubles-tournament-wins: 0
-    leagues-played: 6
-    league-wins: 4
-    singles-league-wins: 3
-    doubles-league-wins: 1
-  a05039e7-6d63-4a0f-aa3d-883bce8100b7:
-    name: TYPE_NOOB
-    rating: 2982.91988
-    rating-history:
-      2026-09: 2982.91988
-      2026-10: 2982.91988
-      2026-11: 2982.91988
-    games-played: 26
-    wins: 9
-    losses: 17
-    points-for: 125
-    points-against: 184
-    sets-for: 13
-    sets-against: 28
-    singles-games-played: 16
-    singles-wins: 7
-    singles-losses: 9
-    singles-points-for: 62
-    singles-points-against: 75
-    singles-sets-for: 8
-    singles-sets-against: 10
-    doubles-games-played: 10
+      2026-11: 2980.26819
+    games-played: 17
+    wins: 4
+    losses: 13
+    points-for: 105
+    points-against: 134
+    sets-for: 8
+    sets-against: 18
+    singles-games-played: 12
+    singles-wins: 2
+    singles-losses: 10
+    singles-points-for: 46
+    singles-points-against: 82
+    singles-sets-for: 2
+    singles-sets-against: 11
+    doubles-games-played: 5
     doubles-wins: 2
-    doubles-losses: 8
-    doubles-points-for: 63
-    doubles-points-against: 109
-    doubles-sets-for: 5
-    doubles-sets-against: 18
+    doubles-losses: 3
+    doubles-points-for: 59
+    doubles-points-against: 52
+    doubles-sets-for: 6
+    doubles-sets-against: 7
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 3
+    leagues-played: 2
+    league-wins: 0
+    singles-league-wins: 0
+    doubles-league-wins: 0
+  c755d081-1374-4cf4-9801-b7e1ab19d947:
+    name: sooo2486
+    rating: 3090.3227
+    rating-history:
+      2026-08: 3061.44782
+      2026-09: 3075.15762
+      2026-10: 3075.15762
+      2026-11: 3090.3227
+    games-played: 70
+    wins: 53
+    losses: 17
+    points-for: 583
+    points-against: 408
+    sets-for: 89
+    sets-against: 37
+    singles-games-played: 53
+    singles-wins: 41
+    singles-losses: 12
+    singles-points-for: 413
+    singles-points-against: 284
+    singles-sets-for: 63
+    singles-sets-against: 24
+    doubles-games-played: 17
+    doubles-wins: 12
+    doubles-losses: 5
+    doubles-points-for: 170
+    doubles-points-against: 124
+    doubles-sets-for: 26
+    doubles-sets-against: 13
+    tournaments-played: 4
+    tournament-wins: 1
+    singles-tournament-wins: 1
+    doubles-tournament-wins: 0
+    leagues-played: 8
+    league-wins: 5
+    singles-league-wins: 3
+    doubles-league-wins: 2
+  a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+    name: TYPE_NOOB
+    rating: 2964.83584
+    rating-history:
+      2026-09: 2982.91988
+      2026-10: 2982.91988
+      2026-11: 2964.83584
+    games-played: 44
+    wins: 13
+    losses: 31
+    points-for: 218
+    points-against: 334
+    sets-for: 20
+    sets-against: 48
+    singles-games-played: 29
+    singles-wins: 10
+    singles-losses: 19
+    singles-points-for: 126
+    singles-points-against: 172
+    singles-sets-for: 12
+    singles-sets-against: 22
+    doubles-games-played: 15
+    doubles-wins: 3
+    doubles-losses: 12
+    doubles-points-for: 92
+    doubles-points-against: 162
+    doubles-sets-for: 8
+    doubles-sets-against: 26
+    tournaments-played: 2
+    tournament-wins: 0
+    singles-tournament-wins: 0
+    doubles-tournament-wins: 0
+    leagues-played: 5
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
   6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
     name: Alpha6000
-    rating: 3017.91193
+    rating: 3040.28425
     rating-history:
       2026-08: 3001.25059
       2026-09: 3032.17702
       2026-10: 3032.17702
-      2026-11: 3017.91193
-    games-played: 49
-    wins: 28
-    losses: 21
-    points-for: 374
-    points-against: 363
-    sets-for: 50
-    sets-against: 46
-    singles-games-played: 36
-    singles-wins: 21
-    singles-losses: 15
-    singles-points-for: 265
-    singles-points-against: 249
-    singles-sets-for: 35
-    singles-sets-against: 30
-    doubles-games-played: 13
-    doubles-wins: 7
-    doubles-losses: 6
-    doubles-points-for: 109
-    doubles-points-against: 114
-    doubles-sets-for: 15
-    doubles-sets-against: 16
-    tournaments-played: 3
+      2026-11: 3040.28425
+    games-played: 67
+    wins: 39
+    losses: 28
+    points-for: 529
+    points-against: 490
+    sets-for: 66
+    sets-against: 59
+    singles-games-played: 49
+    singles-wins: 30
+    singles-losses: 19
+    singles-points-for: 361
+    singles-points-against: 324
+    singles-sets-for: 45
+    singles-sets-against: 36
+    doubles-games-played: 18
+    doubles-wins: 9
+    doubles-losses: 9
+    doubles-points-for: 168
+    doubles-points-against: 166
+    doubles-sets-for: 21
+    doubles-sets-against: 23
+    tournaments-played: 4
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 6
+    leagues-played: 8
     league-wins: 1
     singles-league-wins: 0
     doubles-league-wins: 1
   97bf4ab1-2263-4b42-84f9-08e33133faf2:
     name: LagnaKt
-    rating: 3092.5066
+    rating: 3075.66301
     rating-history:
       2026-08: 3020.31721
       2026-09: 3073.15793
       2026-10: 3073.15793
-      2026-11: 3092.5066
-    games-played: 52
-    wins: 34
-    losses: 18
-    points-for: 411
-    points-against: 281
-    sets-for: 65
-    sets-against: 33
-    singles-games-played: 35
-    singles-wins: 25
-    singles-losses: 10
-    singles-points-for: 251
-    singles-points-against: 154
-    singles-sets-for: 41
-    singles-sets-against: 17
+      2026-11: 3075.66301
+    games-played: 67
+    wins: 43
+    losses: 24
+    points-for: 505
+    points-against: 362
+    sets-for: 76
+    sets-against: 41
+    singles-games-played: 50
+    singles-wins: 34
+    singles-losses: 16
+    singles-points-for: 345
+    singles-points-against: 235
+    singles-sets-for: 52
+    singles-sets-against: 25
     doubles-games-played: 17
     doubles-wins: 9
     doubles-losses: 8
@@ -831,29 +933,29 @@ players:
     doubles-points-against: 127
     doubles-sets-for: 24
     doubles-sets-against: 16
-    tournaments-played: 3
+    tournaments-played: 4
     tournament-wins: 2
     singles-tournament-wins: 2
     doubles-tournament-wins: 0
-    leagues-played: 7
+    leagues-played: 8
     league-wins: 1
     singles-league-wins: 1
     doubles-league-wins: 0
   964f2b43-b8c1-4c76-b860-dd3ed53212a2:
     name: Rosario20
-    rating: 2995.58398
+    rating: 2993.85654
     rating-history:
       2026-08: 2983.0
       2026-09: 2995.58398
       2026-10: 2995.58398
-      2026-11: 2995.58398
-    games-played: 10
-    wins: 6
-    losses: 4
-    points-for: 83
-    points-against: 87
-    sets-for: 11
-    sets-against: 11
+      2026-11: 2993.85654
+    games-played: 15
+    wins: 8
+    losses: 7
+    points-for: 125
+    points-against: 139
+    sets-for: 16
+    sets-against: 18
     singles-games-played: 4
     singles-wins: 0
     singles-losses: 4
@@ -861,129 +963,129 @@ players:
     singles-points-against: 45
     singles-sets-for: 1
     singles-sets-against: 8
-    doubles-games-played: 6
-    doubles-wins: 6
-    doubles-losses: 0
-    doubles-points-for: 63
-    doubles-points-against: 42
-    doubles-sets-for: 10
-    doubles-sets-against: 3
-    tournaments-played: 1
-    tournament-wins: 0
-    singles-tournament-wins: 0
-    doubles-tournament-wins: 0
-    leagues-played: 2
-    league-wins: 1
-    singles-league-wins: 0
-    doubles-league-wins: 1
-  634e1202-bfeb-4b78-a56b-d6599020f171:
-    name: omarupin
-    rating: 3001.98766
-    rating-history:
-      2026-08: 3023.91667
-      2026-09: 3001.98766
-      2026-10: 3001.98766
-      2026-11: 3001.98766
-    games-played: 24
-    wins: 9
-    losses: 15
-    points-for: 148
-    points-against: 154
-    sets-for: 19
-    sets-against: 22
-    singles-games-played: 19
-    singles-wins: 6
-    singles-losses: 13
-    singles-points-for: 101
-    singles-points-against: 108
-    singles-sets-for: 12
-    singles-sets-against: 16
-    doubles-games-played: 5
-    doubles-wins: 3
-    doubles-losses: 2
-    doubles-points-for: 47
-    doubles-points-against: 46
-    doubles-sets-for: 7
-    doubles-sets-against: 6
+    doubles-games-played: 11
+    doubles-wins: 8
+    doubles-losses: 3
+    doubles-points-for: 105
+    doubles-points-against: 94
+    doubles-sets-for: 15
+    doubles-sets-against: 10
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
     leagues-played: 3
+    league-wins: 1
+    singles-league-wins: 0
+    doubles-league-wins: 1
+  634e1202-bfeb-4b78-a56b-d6599020f171:
+    name: omarupin
+    rating: 2994.65501
+    rating-history:
+      2026-08: 3023.91667
+      2026-09: 3001.98766
+      2026-10: 3001.98766
+      2026-11: 2994.65501
+    games-played: 40
+    wins: 16
+    losses: 24
+    points-for: 245
+    points-against: 271
+    sets-for: 30
+    sets-against: 34
+    singles-games-played: 30
+    singles-wins: 9
+    singles-losses: 21
+    singles-points-for: 141
+    singles-points-against: 177
+    singles-sets-for: 15
+    singles-sets-against: 24
+    doubles-games-played: 10
+    doubles-wins: 7
+    doubles-losses: 3
+    doubles-points-for: 104
+    doubles-points-against: 94
+    doubles-sets-for: 15
+    doubles-sets-against: 10
+    tournaments-played: 1
+    tournament-wins: 0
+    singles-tournament-wins: 0
+    doubles-tournament-wins: 0
+    leagues-played: 5
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0
   c18ae830-96ab-477e-a81a-450c87b8eabc:
     name: EmeraldREX91
-    rating: 2996.80375
+    rating: 3060.70588
     rating-history:
       2026-08: 2998.16667
       2026-09: 2996.80375
       2026-10: 2996.80375
-      2026-11: 2996.80375
-    games-played: 11
-    wins: 4
-    losses: 7
-    points-for: 65
-    points-against: 70
-    sets-for: 8
-    sets-against: 10
-    singles-games-played: 7
-    singles-wins: 3
+      2026-11: 3060.70588
+    games-played: 30
+    wins: 22
+    losses: 8
+    points-for: 245
+    points-against: 169
+    sets-for: 34
+    sets-against: 15
+    singles-games-played: 21
+    singles-wins: 17
     singles-losses: 4
-    singles-points-for: 43
-    singles-points-against: 45
-    singles-sets-for: 5
-    singles-sets-against: 6
-    doubles-games-played: 4
-    doubles-wins: 1
-    doubles-losses: 3
-    doubles-points-for: 22
-    doubles-points-against: 25
-    doubles-sets-for: 3
-    doubles-sets-against: 4
-    tournaments-played: 1
-    tournament-wins: 0
-    singles-tournament-wins: 0
+    singles-points-for: 157
+    singles-points-against: 104
+    singles-sets-for: 22
+    singles-sets-against: 8
+    doubles-games-played: 9
+    doubles-wins: 5
+    doubles-losses: 4
+    doubles-points-for: 88
+    doubles-points-against: 65
+    doubles-sets-for: 12
+    doubles-sets-against: 7
+    tournaments-played: 2
+    tournament-wins: 1
+    singles-tournament-wins: 1
     doubles-tournament-wins: 0
-    leagues-played: 1
-    league-wins: 0
-    singles-league-wins: 0
-    doubles-league-wins: 0
+    leagues-played: 3
+    league-wins: 2
+    singles-league-wins: 1
+    doubles-league-wins: 1
   14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
     name: M0nJ
-    rating: 3013.92384
+    rating: 3035.15574
     rating-history:
       2026-08: 2988.20151
       2026-09: 2993.18957
       2026-10: 2993.18957
-      2026-11: 3013.92384
-    games-played: 40
-    wins: 19
-    losses: 21
-    points-for: 299
-    points-against: 288
-    sets-for: 40
-    sets-against: 37
-    singles-games-played: 26
-    singles-wins: 13
-    singles-losses: 13
-    singles-points-for: 169
-    singles-points-against: 176
-    singles-sets-for: 21
-    singles-sets-against: 22
-    doubles-games-played: 14
-    doubles-wins: 6
-    doubles-losses: 8
-    doubles-points-for: 130
-    doubles-points-against: 112
-    doubles-sets-for: 19
-    doubles-sets-against: 15
+      2026-11: 3035.15574
+    games-played: 56
+    wins: 31
+    losses: 25
+    points-for: 432
+    points-against: 394
+    sets-for: 56
+    sets-against: 44
+    singles-games-played: 37
+    singles-wins: 21
+    singles-losses: 16
+    singles-points-for: 245
+    singles-points-against: 234
+    singles-sets-for: 29
+    singles-sets-against: 25
+    doubles-games-played: 19
+    doubles-wins: 10
+    doubles-losses: 9
+    doubles-points-for: 187
+    doubles-points-against: 160
+    doubles-sets-for: 27
+    doubles-sets-against: 19
     tournaments-played: 1
     tournament-wins: 0
     singles-tournament-wins: 0
     doubles-tournament-wins: 0
-    leagues-played: 6
+    leagues-played: 8
     league-wins: 0
     singles-league-wins: 0
     doubles-league-wins: 0

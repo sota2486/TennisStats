@@ -10295,6 +10295,5361 @@ match-singles:
     - BRBRBBRB
     - BRBBBB
     winner: BLUE
+  '195':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T10:44:22.374913962Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 1
+    deuce: false
+    per-player:
+      c91dbcd4-509b-40c1-9806-ec91cd2259a0:
+        name: zundamonpj
+        rating-before: 3000.0
+        rating-after: 3002.5
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 3000.0
+        rating-after: 2997.66667
+    red:
+      uuid: c91dbcd4-509b-40c1-9806-ec91cd2259a0
+      name: zundamonpj
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 5-2
+    point-progression:
+    - RRRBRBR
+    winner: RED
+  '196':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T10:46:31.920316294Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 1
+    deuce: false
+    per-player:
+      c91dbcd4-509b-40c1-9806-ec91cd2259a0:
+        name: zundamonpj
+        rating-before: 3002.5
+        rating-after: 3004.5
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2997.66667
+        rating-after: 2995.66667
+    red:
+      uuid: c91dbcd4-509b-40c1-9806-ec91cd2259a0
+      name: zundamonpj
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 5-4
+    point-progression:
+    - BBRRRRBBR
+    winner: RED
+  '197':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T10:49:57.620191014Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 1
+    deuce: false
+    per-player:
+      57431ef6-5a46-4d19-9cc1-1acfec3dc08a:
+        name: Philia_Gray
+        shots: 5
+        points: 2
+        self-errors: 0
+        serves: 6
+        faults: 3
+        double-faults: 1
+        aces: 1
+        rally-sum: 11
+        rally-count: 6
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 2
+          SMASH: 2
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2991.16667
+        rating-after: 2989.0
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2995.66667
+        rating-after: 2997.91667
+    red:
+      uuid: 57431ef6-5a46-4d19-9cc1-1acfec3dc08a
+      name: Philia_Gray
+      sets-won: 0
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 1
+    set-scores:
+    - 3-5
+    point-progression:
+    - BBRRBBRB
+    winner: BLUE
+  '198':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T11:23:07.368701465Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 1
+    deuce: false
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 8
+        points: 4
+        self-errors: 0
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 19
+        rally-count: 8
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3092.5066
+        rating-after: 3094.5066
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2997.91667
+        rating-after: 2995.91667
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 5-4
+    point-progression:
+    - RRBBBRRBR
+    winner: RED
+  '204':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:34:30.285460183Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 7
+        points: 6
+        self-errors: 2
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 13
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3010.00485
+        rating-after: 3012.95128
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 7
+        points: 1
+        self-errors: 4
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 13
+        rally-count: 8
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2999.29166
+        rating-after: 2996.69641
+    red:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 1
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    set-scores:
+    - 7-2
+    point-progression:
+    - RRRBRRRBR
+    winner: RED
+  '199':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T13:34:53.735472941Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 17
+        points: 7
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 32
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 7
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3021.94103
+        rating-after: 3024.16655
+      95dd1a33-5ce7-463d-b49c-9cba737c940e:
+        rating-before: 3002.35604
+        rating-after: 3000.22201
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: 95dd1a33-5ce7-463d-b49c-9cba737c940e
+      name: AndroidA
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - BBBRRRRBRBRR
+    winner: RED
+  '203':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T13:34:54.183812157Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 9
+        points: 7
+        self-errors: 1
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 0
+          unreachable: 2
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2990.1442
+        rating-after: 2992.82025
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 9
+        points: 3
+        self-errors: 3
+        serves: 7
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2970.42493
+        rating-after: 2968.02353
+    red:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 1
+    blue:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    set-scores:
+    - 7-3
+    point-progression:
+    - RRRBRRBRBR
+    winner: RED
+  '200':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T13:35:01.435624448Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 16
+        points: 2
+        self-errors: 5
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 31
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 1
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 14
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2975.15605
+        rating-after: 2973.15605
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 16
+        points: 7
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 31
+        rally-count: 9
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 3
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3094.5066
+        rating-after: 3096.90985
+    red:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    set-scores:
+    - 2-7
+    point-progression:
+    - BBBRRBBBB
+    winner: BLUE
+  '201':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T13:35:09.334225600Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 15
+        points: 7
+        self-errors: 2
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 30
+        rally-count: 12
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3006.89574
+        rating-after: 3009.71267
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 15
+        points: 5
+        self-errors: 3
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 30
+        rally-count: 12
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 8
+        rating-before: 3017.20359
+        rating-after: 3014.48717
+    red:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - RBBRBRBRRBRR
+    winner: RED
+  '202':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T13:35:29.936644553Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 10
+        points: 5
+        self-errors: 2
+        serves: 7
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3083.98107
+        rating-after: 3086.58933
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 11
+        points: 1
+        self-errors: 4
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 8
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3005.63217
+        rating-after: 3003.48783
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    blue:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 0
+    set-scores:
+    - 7-2
+    point-progression:
+    - RRBBRRRRR
+    winner: RED
+  '206':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T13:37:53.087823026Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 4
+        points: 7
+        self-errors: 0
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 3
+        rally-sum: 4
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3014.48717
+        rating-after: 3017.98717
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2995.91667
+        rating-after: 2992.91667
+    red:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    set-scores:
+    - 0-7
+    point-progression:
+    - BBBBBBB
+    winner: BLUE
+  '210':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:38:18.135171186Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 10
+        points: 6
+        self-errors: 0
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 19
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 2992.82025
+        rating-after: 2997.58008
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 10
+        points: 1
+        self-errors: 3
+        serves: 6
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 20
+        rally-count: 8
+        fails:
+          whiff: 1
+          unreachable: 3
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 2
+          SMASH: 1
+          LOB: 6
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3012.95128
+        rating-after: 3008.77588
+    red:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 1
+    blue:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    set-scores:
+    - 7-1
+    point-progression:
+    - RBRRRRRR
+    winner: RED
+  '209':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T13:38:28.583475022Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 16
+        points: 7
+        self-errors: 1
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 28
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 3086.58933
+        rating-after: 3089.00223
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 15
+        points: 3
+        self-errors: 1
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 28
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 3
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 14
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2996.69641
+        rating-after: 2994.64587
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    set-scores:
+    - 7-3
+    point-progression:
+    - RBBRRBRRRR
+    winner: RED
+  '208':
+    court-id: 7
+    court-surface: HARD
+    timestamp: '2026-11-28T13:38:43.682910520Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 18
+        points: 7
+        self-errors: 1
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 37
+        rally-count: 9
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 16
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3009.71267
+        rating-after: 3012.50422
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 19
+        points: 2
+        self-errors: 4
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 37
+        rally-count: 9
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 17
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2968.02353
+        rating-after: 2965.63479
+    red:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    blue:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    set-scores:
+    - 7-2
+    point-progression:
+    - RRRRBRBRR
+    winner: RED
+  '207':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T13:39:14.982665846Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 9
+        points: 3
+        self-errors: 2
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 21
+        rally-count: 10
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2973.15605
+        rating-after: 2970.92382
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 14
+        points: 7
+        self-errors: 4
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 1
+        rally-sum: 22
+        rally-count: 11
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3003.48783
+        rating-after: 3005.912
+    red:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    blue:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 1
+    set-scores:
+    - 4-7
+    point-progression:
+    - BRBRBBBBRRB
+    winner: BLUE
+  '205':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T13:39:40.156818595Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 10
+        points: 5
+        self-errors: 2
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 3
+        rally-sum: 21
+        rally-count: 12
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3024.16655
+        rating-after: 3022.12112
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 11
+        points: 7
+        self-errors: 2
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 21
+        rally-count: 12
+        fails:
+          whiff: 0
+          unreachable: 3
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 1
+          LOB: 6
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3096.90985
+        rating-after: 3099.06892
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 0
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    set-scores:
+    - 5-7
+    point-progression:
+    - RBRBBBBBRRRB
+    winner: BLUE
+  '213':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T13:42:05.134462127Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 6
+        points: 7
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 9
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2965.63479
+        rating-after: 2970.93093
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2992.91667
+        rating-after: 2988.26454
+    red:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    blue:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 1
+    set-scores:
+    - 1-7
+    point-progression:
+    - BBBBBRBB
+    winner: BLUE
+  '211':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T13:42:41.189165Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 14
+        points: 6
+        self-errors: 0
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 27
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3022.12112
+        rating-after: 3024.61079
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 18
+        points: 4
+        self-errors: 5
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 32
+        rally-count: 11
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 5
+        rating-before: 3017.98717
+        rating-after: 3015.66762
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 0
+    set-scores:
+    - 7-4
+    point-progression:
+    - BBBRRRRRBRR
+    winner: RED
+  '215':
+    court-id: 7
+    court-surface: HARD
+    timestamp: '2026-11-28T13:42:55.133784705Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 18
+        points: 7
+        self-errors: 2
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 35
+        rally-count: 9
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 2
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3012.50422
+        rating-after: 3015.48558
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 17
+        points: 1
+        self-errors: 3
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 33
+        rally-count: 8
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 2
+          LOB: 4
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 3008.77588
+        rating-after: 3006.13407
+    red:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    blue:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    set-scores:
+    - 7-2
+    point-progression:
+    - RRRRRRBBR
+    winner: RED
+  '214':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:43:06.489915838Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 14
+        points: 4
+        self-errors: 4
+        serves: 7
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 28
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 0
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2970.92382
+        rating-after: 2968.79669
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 15
+        points: 6
+        self-errors: 4
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 28
+        rally-count: 11
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2994.64587
+        rating-after: 2996.86622
+    red:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 1
+    set-scores:
+    - 5-7
+    point-progression:
+    - BBBRBRBBRRRB
+    winner: BLUE
+  '212':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T13:43:27.889413370Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 11
+        points: 3
+        self-errors: 3
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 22
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3099.06892
+        rating-after: 3091.45669
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 14
+        points: 7
+        self-errors: 2
+        serves: 9
+        faults: 4
+        double-faults: 0
+        aces: 0
+        rally-sum: 23
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3005.912
+        rating-after: 3014.00142
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 0
+    blue:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 1
+    set-scores:
+    - 4-7
+    point-progression:
+    - BBBRBBRBRRB
+    winner: BLUE
+  '216':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T13:44:42.130561617Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 26
+        points: 9
+        self-errors: 6
+        serves: 10
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 48
+        rally-count: 18
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 5
+          double_fault: 0
+        kinds:
+          STRAIGHT: 18
+          SMASH: 0
+          LOB: 7
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3089.00223
+        rating-after: 3091.13795
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 24
+        points: 6
+        self-errors: 5
+        serves: 10
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 47
+        rally-count: 17
+        fails:
+          whiff: 1
+          unreachable: 5
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 17
+          SMASH: 5
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 2997.58008
+        rating-after: 2995.56578
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 0
+    set-scores:
+    - 11-9
+    point-progression:
+    - RRRBRBBBRBBRRBRBBRRR
+    winner: RED
+  '220':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T13:47:23.035323095Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 15
+        points: 5
+        self-errors: 2
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 31
+        rally-count: 12
+        fails:
+          whiff: 5
+          unreachable: 0
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 3
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3006.13407
+        rating-after: 3003.01436
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2988.26454
+        rating-after: 2991.49736
+    red:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 1
+    blue:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - BRBRBRRRRBBR
+    winner: RED
+  '221':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T13:47:30.885602005Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 7
+        points: 7
+        self-errors: 1
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 3
+        rally-sum: 14
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2968.79669
+        rating-after: 2972.51899
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 7
+        points: 5
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 3
+        rally-sum: 14
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 3
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2995.56578
+        rating-after: 2991.97143
+    red:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 1
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - RBRRBBRBRBRR
+    winner: RED
+  '222':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T13:47:39.037817508Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 22
+        points: 7
+        self-errors: 5
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 42
+        rally-count: 12
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 2
+          LOB: 5
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3015.48558
+        rating-after: 3021.89646
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 20
+        points: 5
+        self-errors: 4
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 42
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 2
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 3
+          LOB: 5
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3091.13795
+        rating-after: 3084.93649
+    red:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    blue:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - RRBRRBBRBRBR
+    winner: RED
+  '218':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:47:52.734516953Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 24
+        points: 8
+        self-errors: 4
+        serves: 7
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 45
+        rally-count: 14
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 13
+        rating-before: 3015.66762
+        rating-after: 3017.8617
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 21
+        points: 5
+        self-errors: 2
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 44
+        rally-count: 13
+        fails:
+          whiff: 3
+          unreachable: 3
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 18
+          SMASH: 0
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2970.93093
+        rating-after: 2968.83882
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    blue:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    set-scores:
+    - 8-6
+    point-progression:
+    - RRRBRRRBBBBBRR
+    winner: RED
+  '219':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T13:48:01.390359290Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 9
+        points: 6
+        self-errors: 0
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 12
+        fails:
+          whiff: 5
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3091.45669
+        rating-after: 3093.58845
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 11
+        points: 6
+        self-errors: 3
+        serves: 9
+        faults: 2
+        double-faults: 0
+        aces: 4
+        rally-sum: 20
+        rally-count: 14
+        fails:
+          whiff: 3
+          unreachable: 2
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2996.86622
+        rating-after: 2994.8572
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    set-scores:
+    - 8-6
+    point-progression:
+    - BBBBRRRRRBRBRR
+    winner: RED
+  '217':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T13:50:24.339193841Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 31
+        points: 12
+        self-errors: 4
+        serves: 12
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 61
+        rally-count: 23
+        fails:
+          whiff: 7
+          unreachable: 0
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 25
+          SMASH: 5
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3024.61079
+        rating-after: 3026.84753
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 33
+        points: 10
+        self-errors: 7
+        serves: 16
+        faults: 4
+        double-faults: 0
+        aces: 0
+        rally-sum: 61
+        rally-count: 23
+        fails:
+          whiff: 4
+          unreachable: 2
+          net: 2
+          out: 5
+          double_fault: 0
+        kinds:
+          STRAIGHT: 33
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3014.00142
+        rating-after: 3011.85244
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 0
+    set-scores:
+    - 13-11
+    point-progression:
+    - BBBRBRBRRRRBRBRBBRRBRBRR
+    winner: RED
+  '227':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T13:52:18.935692380Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 11
+        points: 6
+        self-errors: 0
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 21
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 2
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3084.93649
+        rating-after: 3087.6025
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2991.49736
+        rating-after: 2989.44269
+    red:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    blue:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    set-scores:
+    - 1-7
+    point-progression:
+    - BBBRBBBB
+    winner: BLUE
+  '228':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T13:52:34.939369861Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 14
+        points: 2
+        self-errors: 4
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 29
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 0
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2972.51899
+        rating-after: 2970.18151
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 15
+        points: 6
+        self-errors: 2
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 28
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3021.89646
+        rating-after: 3024.64957
+    red:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    set-scores:
+    - 2-7
+    point-progression:
+    - BRBBBRBBB
+    winner: BLUE
+  '225':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T13:52:53.087608920Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 16
+        points: 4
+        self-errors: 3
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 32
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 3
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 4
+        rating-before: 3017.8617
+        rating-after: 3014.68702
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 16
+        points: 6
+        self-errors: 1
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 31
+        rally-count: 10
+        fails:
+          whiff: 0
+          unreachable: 3
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 0
+          LOB: 7
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3003.01436
+        rating-after: 3006.4052
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 0
+    blue:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 1
+    set-scores:
+    - 4-7
+    point-progression:
+    - BBBBBRBRRRB
+    winner: BLUE
+  '223':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:53:00.285216467Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 21
+        points: 7
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 43
+        rally-count: 11
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 17
+          SMASH: 2
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3026.84753
+        rating-after: 3029.20251
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 22
+        points: 4
+        self-errors: 3
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 43
+        rally-count: 11
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 18
+          SMASH: 2
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2968.83882
+        rating-after: 2966.69885
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    set-scores:
+    - 7-4
+    point-progression:
+    - RRRBRBRRBBR
+    winner: RED
+  '224':
+    court-id: 7
+    court-surface: HARD
+    timestamp: '2026-11-28T13:53:14.041335468Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 13
+        points: 6
+        self-errors: 3
+        serves: 9
+        faults: 3
+        double-faults: 0
+        aces: 3
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3011.85244
+        rating-after: 3014.30995
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 10
+        points: 3
+        self-errors: 3
+        serves: 8
+        faults: 3
+        double-faults: 0
+        aces: 1
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 4
+          unreachable: 0
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2994.8572
+        rating-after: 2992.58052
+    red:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 1
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    set-scores:
+    - 7-4
+    point-progression:
+    - RBRRBRRBRBR
+    winner: RED
+  '226':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T13:53:24.535050923Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 21
+        points: 4
+        self-errors: 4
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 42
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 4
+          DROP: 2
+        rating-before: 3093.58845
+        rating-after: 3085.49682
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 21
+        points: 6
+        self-errors: 2
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 41
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 17
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 1
+          DROP: 2
+        rating-before: 2991.97143
+        rating-after: 3000.56845
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 0
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 1
+    set-scores:
+    - 4-7
+    point-progression:
+    - BRRBBBBRBRB
+    winner: BLUE
+  '229':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T13:55:12.743688714Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 11
+        points: 7
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 20
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3029.20251
+        rating-after: 3032.22362
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 9
+        points: 1
+        self-errors: 2
+        serves: 7
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 20
+        rally-count: 8
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 4
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2992.58052
+        rating-after: 2990.05237
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    set-scores:
+    - 7-1
+    point-progression:
+    - RBRRRRRR
+    winner: RED
+  '234':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T13:56:11.292416868Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 12
+        points: 3
+        self-errors: 4
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 2
+        rally-sum: 23
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 2
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 2970.18151
+        rating-after: 2967.91238
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2989.44269
+        rating-after: 2991.89454
+    red:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 1
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 7-4
+    point-progression:
+    - RRRBBRBBRRR
+    winner: RED
+  '232':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T13:56:15.741920271Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 21
+        points: 9
+        self-errors: 3
+        serves: 8
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 40
+        rally-count: 16
+        fails:
+          whiff: 4
+          unreachable: 0
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 5
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 4
+        rating-before: 3014.68702
+        rating-after: 3020.94737
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 19
+        points: 6
+        self-errors: 2
+        serves: 8
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 38
+        rally-count: 15
+        fails:
+          whiff: 4
+          unreachable: 3
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 1
+          LOB: 5
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3087.6025
+        rating-after: 3081.54701
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    blue:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 0
+    set-scores:
+    - 9-7
+    point-progression:
+    - BRRRBBBRBBRRRBRR
+    winner: RED
+  '230':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T13:56:18.938700028Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 15
+        points: 6
+        self-errors: 1
+        serves: 9
+        faults: 2
+        double-faults: 1
+        aces: 0
+        rally-sum: 31
+        rally-count: 13
+        fails:
+          whiff: 3
+          unreachable: 3
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2966.69885
+        rating-after: 2964.59836
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 16
+        points: 7
+        self-errors: 2
+        serves: 9
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 31
+        rally-count: 13
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 3
+          SMASH: 2
+          LOB: 8
+          WEAK_LOB: 1
+          DROP: 2
+        rating-before: 3006.4052
+        rating-after: 3008.60557
+    red:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    blue:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 1
+    set-scores:
+    - 6-8
+    point-progression:
+    - BBBRBBRBRRRRBB
+    winner: BLUE
+  '233':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:56:19.388225011Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 23
+        points: 4
+        self-errors: 3
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 44
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 14
+          SMASH: 3
+          LOB: 3
+          WEAK_LOB: 2
+          DROP: 1
+        rating-before: 3085.49682
+        rating-after: 3080.08497
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 24
+        points: 7
+        self-errors: 3
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 45
+        rally-count: 12
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 17
+          SMASH: 1
+          LOB: 5
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3024.64957
+        rating-after: 3030.24617
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    set-scores:
+    - 5-7
+    point-progression:
+    - BRBRRBBRBRBB
+    winner: BLUE
+  '231':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T13:57:01.395963873Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 16
+        points: 7
+        self-errors: 3
+        serves: 9
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 32
+        rally-count: 16
+        fails:
+          whiff: 3
+          unreachable: 3
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3014.30995
+        rating-after: 3011.4104
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 17
+        points: 9
+        self-errors: 4
+        serves: 8
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 32
+        rally-count: 16
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 2
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 3
+        rating-before: 3000.56845
+        rating-after: 3003.57423
+    red:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 0
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 1
+    set-scores:
+    - 7-9
+    point-progression:
+    - RRRBBRBBRBBRBRBB
+    winner: BLUE
+  '239':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T14:02:00.540677715Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 8
+        points: 7
+        self-errors: 1
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 14
+        rally-count: 9
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3020.94737
+        rating-after: 3023.6822
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 6
+        points: 2
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 14
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 4
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2967.91238
+        rating-after: 2965.59928
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 7-2
+    point-progression:
+    - RBRRRRBRR
+    winner: RED
+  '236':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T14:02:03.942653052Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 6
+        points: 1
+        self-errors: 1
+        serves: 5
+        faults: 2
+        double-faults: 1
+        aces: 0
+        rally-sum: 13
+        rally-count: 7
+        fails:
+          whiff: 1
+          unreachable: 4
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2990.05237
+        rating-after: 2987.33172
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 7
+        points: 6
+        self-errors: 0
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 13
+        rally-count: 7
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3003.57423
+        rating-after: 3006.73972
+    red:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 1
+    set-scores:
+    - 1-7
+    point-progression:
+    - BRBBBBBB
+    winner: BLUE
+  '235':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T14:02:14.340774387Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 12
+        points: 7
+        self-errors: 0
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 25
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 4
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3032.22362
+        rating-after: 3035.10553
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 13
+        points: 2
+        self-errors: 2
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 25
+        rally-count: 9
+        fails:
+          whiff: 3
+          unreachable: 2
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 3
+          SMASH: 0
+          LOB: 9
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3008.60557
+        rating-after: 3006.09636
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    set-scores:
+    - 7-2
+    point-progression:
+    - RRRRRBBRR
+    winner: RED
+  '237':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T14:02:15.042296288Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 9
+        points: 2
+        self-errors: 4
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 17
+        rally-count: 9
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 0
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2964.59836
+        rating-after: 2962.59836
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 8
+        points: 6
+        self-errors: 0
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 16
+        rally-count: 8
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3081.54701
+        rating-after: 3083.96227
+    red:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    blue:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    set-scores:
+    - 2-7
+    point-progression:
+    - BBBRBBRBB
+    winner: BLUE
+  '238':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:02:37.045175473Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 15
+        points: 1
+        self-errors: 6
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 28
+        rally-count: 8
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 1
+          out: 5
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3011.4104
+        rating-after: 3008.73403
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 14
+        points: 6
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 26
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 2
+          DROP: 0
+        rating-before: 3030.24617
+        rating-after: 3033.37845
+    red:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    set-scores:
+    - 1-7
+    point-progression:
+    - BBBRBBBB
+    winner: BLUE
+  '240':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:03:46.193890535Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 23
+        points: 5
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 46
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 0
+          LOB: 10
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3080.08497
+        rating-after: 3082.22473
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2991.89454
+        rating-after: 2989.87486
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - RRBBRRRBRBBR
+    winner: RED
+  '245':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:05:24.104331156Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 6
+        points: 6
+        self-errors: 0
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 12
+        rally-count: 6
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3008.73403
+        rating-after: 3012.09259
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2989.87486
+        rating-after: 2987.06345
+    red:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 7-0
+    point-progression:
+    - RRRRRRR
+    winner: RED
+  '242':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T14:05:44.495268111Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 16
+        points: 1
+        self-errors: 4
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 30
+        rally-count: 8
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 2
+          LOB: 7
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3006.09636
+        rating-after: 3003.91191
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 18
+        points: 7
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 30
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 5
+          LOB: 2
+          WEAK_LOB: 1
+          DROP: 1
+        rating-before: 3083.96227
+        rating-after: 3086.72561
+    red:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    blue:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    set-scores:
+    - 1-7
+    point-progression:
+    - BBBBBBRB
+    winner: BLUE
+  '243':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T14:06:05.140833445Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 11
+        points: 2
+        self-errors: 4
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 20
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 2
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2987.33172
+        rating-after: 2985.06195
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 11
+        points: 7
+        self-errors: 2
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 22
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3033.37845
+        rating-after: 3035.95577
+    red:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    set-scores:
+    - 3-7
+    point-progression:
+    - RBBBBRRBBB
+    winner: BLUE
+  '246':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T14:06:05.991759180Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 10
+        points: 7
+        self-errors: 0
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3023.6822
+        rating-after: 3030.23746
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 8
+        points: 3
+        self-errors: 0
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 5
+          unreachable: 2
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 2
+          SMASH: 0
+          LOB: 6
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3082.22473
+        rating-after: 3076.21218
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 0
+    set-scores:
+    - 7-3
+    point-progression:
+    - RBRBRBRRRR
+    winner: RED
+  '241':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:06:30.146727147Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 15
+        points: 7
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 30
+        rally-count: 12
+        fails:
+          whiff: 4
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3035.10553
+        rating-after: 3037.32007
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 16
+        points: 5
+        self-errors: 4
+        serves: 9
+        faults: 3
+        double-faults: 0
+        aces: 1
+        rally-sum: 30
+        rally-count: 12
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 1
+          DROP: 2
+        rating-before: 3006.73972
+        rating-after: 3004.62033
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - RRBRRRBBBBRR
+    winner: RED
+  '244':
+    court-id: 27
+    court-surface: HARD
+    timestamp: '2026-11-28T14:07:52.993701768Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 24
+        points: 9
+        self-errors: 4
+        serves: 12
+        faults: 2
+        double-faults: 0
+        aces: 1
+        rally-sum: 48
+        rally-count: 17
+        fails:
+          whiff: 4
+          unreachable: 0
+          net: 2
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 18
+          SMASH: 2
+          LOB: 4
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2962.59836
+        rating-after: 2965.01341
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 25
+        points: 7
+        self-errors: 6
+        serves: 12
+        faults: 3
+        double-faults: 0
+        aces: 0
+        rally-sum: 48
+        rally-count: 17
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 2
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 22
+          SMASH: 2
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2965.59928
+        rating-after: 2963.27256
+    red:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 1
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 10-8
+    point-progression:
+    - RBBRRRRRBBBBRBRBRR
+    winner: RED
+  '250':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:10:15.495744403Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 4
+        points: 6
+        self-errors: 0
+        serves: 9
+        faults: 5
+        double-faults: 1
+        aces: 3
+        rally-sum: 9
+        rally-count: 8
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 3
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2985.06195
+        rating-after: 2987.94205
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2987.06345
+        rating-after: 2984.44336
+    red:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 7-3
+    point-progression:
+    - RRBBRBRRRR
+    winner: RED
+  '252':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T14:10:38.543431520Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 20
+        points: 2
+        self-errors: 3
+        serves: 7
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 36
+        rally-count: 9
+        fails:
+          whiff: 1
+          unreachable: 3
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 20
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3012.09259
+        rating-after: 3009.54689
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 18
+        points: 7
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 36
+        rally-count: 9
+        fails:
+          whiff: 0
+          unreachable: 1
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 12
+        rating-before: 3030.23746
+        rating-after: 3033.14674
+    red:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 0
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    set-scores:
+    - 2-7
+    point-progression:
+    - BRBBBRBBB
+    winner: BLUE
+  '251':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:10:42.593580764Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 12
+        points: 2
+        self-errors: 4
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 24
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 1
+          LOB: 5
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2965.01341
+        rating-after: 2963.01341
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 12
+        points: 6
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 23
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 2
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3076.21218
+        rating-after: 3078.65619
+    red:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    set-scores:
+    - 2-7
+    point-progression:
+    - BBRRBBBBB
+    winner: BLUE
+  '247':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T14:10:47.047815709Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 18
+        points: 4
+        self-errors: 3
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 34
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 7
+          LOB: 4
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3037.32007
+        rating-after: 3035.15142
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 18
+        points: 6
+        self-errors: 2
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 34
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 3
+          LOB: 4
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3086.72561
+        rating-after: 3089.1021
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 0
+    blue:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    set-scores:
+    - 4-7
+    point-progression:
+    - BBBBBRBRRRB
+    winner: BLUE
+  '248':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T14:11:36.543098226Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 22
+        points: 6
+        self-errors: 5
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 44
+        rally-count: 14
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 3
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 3
+          LOB: 0
+          WEAK_LOB: 3
+          DROP: 3
+        rating-before: 3004.62033
+        rating-after: 3002.50589
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 22
+        points: 8
+        self-errors: 5
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 44
+        rally-count: 14
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 0
+          LOB: 6
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3035.95577
+        rating-after: 3038.1666
+    red:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    set-scores:
+    - 6-8
+    point-progression:
+    - RBRBRBBBRRBRBB
+    winner: BLUE
+  '249':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T14:11:56.095269846Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 15
+        points: 4
+        self-errors: 3
+        serves: 7
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 29
+        rally-count: 12
+        fails:
+          whiff: 2
+          unreachable: 3
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 1
+          LOB: 6
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3003.91191
+        rating-after: 2999.57781
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 17
+        points: 8
+        self-errors: 3
+        serves: 9
+        faults: 2
+        double-faults: 0
+        aces: 1
+        rally-sum: 31
+        rally-count: 13
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 3
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2963.27256
+        rating-after: 2967.75772
+    red:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 1
+    set-scores:
+    - 6-8
+    point-progression:
+    - BBBRBBBRRRRRBB
+    winner: BLUE
+  '256':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:15:03.544814093Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 10
+        points: 0
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 23
+        rally-count: 7
+        fails:
+          whiff: 5
+          unreachable: 1
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 2999.57781
+        rating-after: 2997.36859
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 13
+        points: 7
+        self-errors: 0
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 23
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3078.65619
+        rating-after: 3081.5631
+    red:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    set-scores:
+    - 0-7
+    point-progression:
+    - BBBBBBB
+    winner: BLUE
+  '257':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T14:15:31.198380105Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 12
+        points: 4
+        self-errors: 4
+        serves: 9
+        faults: 2
+        double-faults: 0
+        aces: 2
+        rally-sum: 22
+        rally-count: 11
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 0
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 0
+          LOB: 4
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2987.94205
+        rating-after: 2985.7594
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 10
+        points: 6
+        self-errors: 0
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 19
+        rally-count: 10
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 3
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 3
+        rating-before: 3033.14674
+        rating-after: 3035.53373
+    red:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    set-scores:
+    - 4-7
+    point-progression:
+    - RBBRRBBRBBB
+    winner: BLUE
+  '254':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T14:15:41.898069958Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 11
+        points: 7
+        self-errors: 0
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 23
+        rally-count: 8
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 1
+          LOB: 4
+          WEAK_LOB: 1
+          DROP: 1
+        rating-before: 3089.1021
+        rating-after: 3091.5937
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 12
+        points: 1
+        self-errors: 4
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 23
+        rally-count: 8
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 4
+          LOB: 1
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 2967.75772
+        rating-after: 2965.75772
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 7-1
+    point-progression:
+    - RRRRRBRR
+    winner: RED
+  '253':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:15:50.492917405Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 19
+        points: 5
+        self-errors: 2
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 38
+        rally-count: 12
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3035.15142
+        rating-after: 3032.98978
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 19
+        points: 7
+        self-errors: 1
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 38
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 16
+          SMASH: 0
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3038.1666
+        rating-after: 3040.41283
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    set-scores:
+    - 5-7
+    point-progression:
+    - BRBBBRBRRBRB
+    winner: BLUE
+  '255':
+    court-id: 7
+    court-surface: HARD
+    timestamp: '2026-11-28T14:16:06.249416557Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 9
+        points: 6
+        self-errors: 2
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 3
+        rally-sum: 18
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3002.50589
+        rating-after: 3004.96073
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2984.44336
+        rating-after: 2982.17024
+    red:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 7-4
+    point-progression:
+    - RRRBRRBBBRR
+    winner: RED
+  '258':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T14:16:06.703663970Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 17
+        points: 4
+        self-errors: 3
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 33
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2963.01341
+        rating-after: 2960.9243
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 17
+        points: 7
+        self-errors: 2
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 34
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 16
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3009.54689
+        rating-after: 3011.73872
+    red:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 0
+    blue:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 1
+    set-scores:
+    - 5-7
+    point-progression:
+    - BBRRBBRRBBRB
+    winner: BLUE
+  '260':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:17:55.251321240Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 7
+        points: 7
+        self-errors: 0
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 12
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3040.41283
+        rating-after: 3043.47601
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2982.17024
+        rating-after: 2979.75267
+    red:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 1
+    blue:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 0
+    set-scores:
+    - 7-0
+    point-progression:
+    - RRRRRRR
+    winner: RED
+  '263':
+    court-id: 20
+    court-surface: HARD
+    timestamp: '2026-11-28T14:18:16.301865016Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 8
+        points: 0
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 7
+        fails:
+          whiff: 4
+          unreachable: 2
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 2997.36859
+        rating-after: 2994.65501
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 12
+        points: 7
+        self-errors: 1
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 19
+        rally-count: 8
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3011.73872
+        rating-after: 3014.89891
+    red:
+      uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      name: omarupin
+      sets-won: 0
+    blue:
+      uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      name: Opanku
+      sets-won: 1
+    set-scores:
+    - 1-7
+    point-progression:
+    - BBRBBBBB
+    winner: BLUE
+  '259':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:18:40.546603899Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 7
+        points: 6
+        self-errors: 2
+        serves: 7
+        faults: 2
+        double-faults: 1
+        aces: 1
+        rally-sum: 12
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3032.98978
+        rating-after: 3035.15574
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 6
+        points: 3
+        self-errors: 3
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 1
+        rally-sum: 12
+        rally-count: 10
+        fails:
+          whiff: 4
+          unreachable: 0
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2965.75772
+        rating-after: 2963.70311
+    red:
+      uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      name: M0nJ
+      sets-won: 1
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 7-5
+    point-progression:
+    - RRRRBBRRBBBR
+    winner: RED
+  '264':
+    court-id: 14
+    court-surface: HARD
+    timestamp: '2026-11-28T14:18:55.849900507Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 11
+        points: 4
+        self-errors: 2
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 1
+        rally-sum: 21
+        rally-count: 11
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 2
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2985.7594
+        rating-after: 2982.26819
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 12
+        points: 6
+        self-errors: 3
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 3
+        rally-sum: 21
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 1
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2960.9243
+        rating-after: 2964.54023
+    red:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    blue:
+      uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      name: Dra_goons
+      sets-won: 1
+    set-scores:
+    - 5-7
+    point-progression:
+    - RBBRBBRBRRBB
+    winner: BLUE
+  '261':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T14:18:56.446146985Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 16
+        points: 2
+        self-errors: 3
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 31
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 3
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3091.5937
+        rating-after: 3088.49186
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 16
+        points: 7
+        self-errors: 1
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 32
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 2
+          LOB: 6
+          WEAK_LOB: 2
+          DROP: 0
+        rating-before: 3081.5631
+        rating-after: 3084.96509
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 0
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    set-scores:
+    - 3-7
+    point-progression:
+    - BBBBRRRBBB
+    winner: BLUE
+  '262':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T14:19:02.664131094Z'
+    status: COMPLETED
+    points-to-win-set: 7
+    sets-to-win-match: 1
+    deuce: true
+    league-id: '2026112802'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 16
+        points: 6
+        self-errors: 1
+        serves: 7
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 33
+        rally-count: 14
+        fails:
+          whiff: 3
+          unreachable: 4
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 3
+          DROP: 5
+        rating-before: 3004.96073
+        rating-after: 3002.84502
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 17
+        points: 8
+        self-errors: 1
+        serves: 7
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 33
+        rally-count: 14
+        fails:
+          whiff: 5
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 8
+        rating-before: 3035.53373
+        rating-after: 3037.74551
+    red:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 0
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 1
+    set-scores:
+    - 6-8
+    point-progression:
+    - RRBRBRBRBBBRBB
+    winner: BLUE
+  '265':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T14:33:28.245325347Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 23
+        points: 11
+        self-errors: 6
+        serves: 11
+        faults: 2
+        double-faults: 0
+        aces: 2
+        rally-sum: 44
+        rally-count: 20
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 5
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 19
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2963.70311
+        rating-after: 2966.83584
+      8071def1-e8be-44e4-866a-18cc254be561:
+        name: Nulldelo
+        rating-before: 2979.75267
+        rating-after: 2976.73003
+    red:
+      uuid: 8071def1-e8be-44e4-866a-18cc254be561
+      name: Nulldelo
+      sets-won: 1
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 2
+    set-scores:
+    - 2-5
+    - 5-1
+    - 2-5
+    point-progression:
+    - RBBBRBB
+    - RBRRRR
+    - BBRRBBB
+    winner: BLUE
+  '266':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:40:24.393865408Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 13
+        points: 9
+        self-errors: 2
+        serves: 8
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 26
+        rally-count: 14
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3088.49186
+        rating-after: 3091.56909
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 15
+        points: 5
+        self-errors: 7
+        serves: 9
+        faults: 1
+        double-faults: 0
+        aces: 2
+        rally-sum: 28
+        rally-count: 16
+        fails:
+          whiff: 1
+          unreachable: 3
+          net: 0
+          out: 7
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2966.83584
+        rating-after: 2964.83584
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 2
+    blue:
+      uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      name: TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 5-1
+    - 6-4
+    point-progression:
+    - RBRRRR
+    - BBRRRRBBRR
+    winner: RED
+  '267':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:41:01.159240967Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 0
+    blue:
+      uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      name: pipis_57
+      sets-won: 0
+    set-scores: []
+    point-progression: []
+    winner: RED
+  '268':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T14:42:32.446158431Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 30
+        points: 10
+        self-errors: 0
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 58
+        rally-count: 13
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 27
+          SMASH: 1
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3084.96509
+        rating-after: 3088.42464
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 28
+        points: 3
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 58
+        rally-count: 13
+        fails:
+          whiff: 9
+          unreachable: 0
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 14
+          SMASH: 1
+          LOB: 13
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2982.26819
+        rating-after: 2980.26819
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 2
+    blue:
+      uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      name: Taikin
+      sets-won: 0
+    set-scores:
+    - 5-0
+    - 5-3
+    point-progression:
+    - RRRRR
+    - RRBBBRRR
+    winner: RED
+  '269':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T14:42:57.096425333Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 37
+        points: 11
+        self-errors: 9
+        serves: 12
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 69
+        rally-count: 21
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 5
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 32
+          SMASH: 3
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3043.47601
+        rating-after: 3045.66187
+      ba70a6e4-357e-4f17-a382-3f0881685e89:
+        name: east_company
+        shots: 36
+        points: 10
+        self-errors: 9
+        serves: 11
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 73
+        rally-count: 22
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 3
+          out: 6
+          double_fault: 0
+        kinds:
+          STRAIGHT: 34
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2992.16667
+        rating-after: 2990.08552
+    red:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 2
+    blue:
+      uuid: ba70a6e4-357e-4f17-a382-3f0881685e89
+      name: east_company
+      sets-won: 1
+    set-scores:
+    - 2-5
+    - 5-2
+    - 5-3
+    point-progression:
+    - BBBRBRB
+    - RBRBRRR
+    - BRRRRBBR
+    winner: RED
+  '270':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T14:47:56.995798389Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 39
+        points: 14
+        self-errors: 2
+        serves: 15
+        faults: 4
+        double-faults: 1
+        aces: 1
+        rally-sum: 79
+        rally-count: 23
+        fails:
+          whiff: 5
+          unreachable: 2
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 25
+          SMASH: 2
+          LOB: 9
+          WEAK_LOB: 3
+          DROP: 0
+        rating-before: 3091.56909
+        rating-after: 3095.21357
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 40
+        points: 9
+        self-errors: 6
+        serves: 14
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 79
+        rally-count: 23
+        fails:
+          whiff: 5
+          unreachable: 3
+          net: 1
+          out: 5
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 7
+          LOB: 0
+          WEAK_LOB: 2
+          DROP: 22
+        rating-before: 3037.74551
+        rating-after: 3035.05286
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 2
+    blue:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 0
+    set-scores:
+    - 5-3
+    - 9-7
+    point-progression:
+    - RBBBRRRR
+    - BBBRRRBRRBRBRBRR
+    winner: RED
+  '271':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:51:28.994628654Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 27
+        points: 3
+        self-errors: 2
+        serves: 7
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 59
+        rally-count: 13
+        fails:
+          whiff: 3
+          unreachable: 5
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 16
+          SMASH: 0
+          LOB: 8
+          WEAK_LOB: 1
+          DROP: 2
+        rating-before: 3088.42464
+        rating-after: 3080.57599
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 32
+        points: 9
+        self-errors: 3
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 52
+        rally-count: 12
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 23
+          SMASH: 5
+          LOB: 3
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3045.66187
+        rating-after: 3055.36577
+    red:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 0
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 2
+    set-scores:
+    - 2-5
+    - 1-5
+    point-progression:
+    - RBBRBBB
+    - BRBBBB
+    winner: BLUE
+  '272':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T14:59:08.545787116Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 17
+        points: 12
+        self-errors: 1
+        serves: 14
+        faults: 3
+        double-faults: 1
+        aces: 4
+        rally-sum: 34
+        rally-count: 21
+        fails:
+          whiff: 7
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 3
+        rating-before: 3035.05286
+        rating-after: 3040.28425
+      97bf4ab1-2263-4b42-84f9-08e33133faf2:
+        name: LagnaKt
+        shots: 18
+        points: 9
+        self-errors: 4
+        serves: 15
+        faults: 4
+        double-faults: 0
+        aces: 2
+        rally-sum: 35
+        rally-count: 22
+        fails:
+          whiff: 6
+          unreachable: 3
+          net: 1
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 1
+          LOB: 5
+          WEAK_LOB: 2
+          DROP: 1
+        rating-before: 3080.57599
+        rating-after: 3075.66301
+    red:
+      uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      name: Alpha6000
+      sets-won: 2
+    blue:
+      uuid: 97bf4ab1-2263-4b42-84f9-08e33133faf2
+      name: LagnaKt
+      sets-won: 1
+    set-scores:
+    - 5-3
+    - 3-5
+    - 5-2
+    point-progression:
+    - BRBRRRBR
+    - BBRBRRBB
+    - RRBRRBR
+    winner: RED
+  '273':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T15:04:41.867292235Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    tournament-id: '20261128'
+    per-player:
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 43
+        points: 10
+        self-errors: 4
+        serves: 13
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 84
+        rally-count: 24
+        fails:
+          whiff: 4
+          unreachable: 6
+          net: 2
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 22
+          SMASH: 3
+          LOB: 16
+          WEAK_LOB: 1
+          DROP: 1
+        rating-before: 3095.21357
+        rating-after: 3090.3227
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 43
+        points: 12
+        self-errors: 2
+        serves: 12
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 78
+        rally-count: 22
+        fails:
+          whiff: 6
+          unreachable: 2
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 27
+          SMASH: 10
+          LOB: 4
+          WEAK_LOB: 1
+          DROP: 1
+        rating-before: 3055.36577
+        rating-after: 3060.70588
+    red:
+      uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      name: sooo2486
+      sets-won: 1
+    blue:
+      uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      name: EmeraldREX91
+      sets-won: 2
+    set-scores:
+    - 6-4
+    - 1-5
+    - 3-5
+    point-progression:
+    - RRBRBRBBRR
+    - RBBBBB
+    - BRRRBBBB
+    winner: BLUE
 match-doubles:
   '2':
     court-id: 3
@@ -14412,3 +19767,1869 @@ match-doubles:
     - BRRRRR
     - RBRRBRR
     winner: RED
+  '44':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T12:39:08.024780287Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 25
+        points: 5
+        self-errors: 2
+        serves: 6
+        faults: 2
+        double-faults: 1
+        aces: 0
+        rally-sum: 44
+        rally-count: 12
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 1
+          DROP: 13
+        rating-before: 3017.91193
+        rating-after: 3015.16193
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 8
+        points: 2
+        self-errors: 3
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 19
+        rally-count: 5
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3000.0
+        rating-after: 2997.25
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 17
+        points: 6
+        self-errors: 0
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 31
+        rally-count: 7
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 16
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3013.92384
+        rating-after: 3017.04884
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 14
+        points: 2
+        self-errors: 5
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 30
+        rally-count: 8
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 3
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3001.98766
+        rating-after: 3005.11266
+    red:
+      a-uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      a-name: Alpha6000
+      b-uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      b-name: Taikin
+      name: Alpha6000 & Taikin
+      sets-won: 0
+    blue:
+      a-uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      a-name: M0nJ
+      b-uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      b-name: omarupin
+      name: M0nJ & omarupin
+      sets-won: 2
+    set-scores:
+    - 4-6
+    - 3-5
+    point-progression:
+    - BBRRBRRBBB
+    - BRRBRBBB
+    winner: BLUE
+  '43':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T12:39:30.443971383Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      964f2b43-b8c1-4c76-b860-dd3ed53212a2:
+        name: Rosario20
+        shots: 4
+        points: 1
+        self-errors: 1
+        serves: 7
+        faults: 3
+        double-faults: 1
+        aces: 0
+        rally-sum: 8
+        rally-count: 5
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 0
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 2
+          DROP: 0
+        rating-before: 2995.58398
+        rating-after: 2993.05833
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 5
+        points: 1
+        self-errors: 2
+        serves: 2
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 10
+        rally-count: 6
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 1
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 1
+          SMASH: 1
+          LOB: 3
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2972.15237
+        rating-after: 2969.62672
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 3
+        points: 1
+        self-errors: 0
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 9
+        rally-count: 3
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 2
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2996.80375
+        rating-after: 3000.01049
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 7
+        points: 6
+        self-errors: 0
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 3
+        rally-sum: 7
+        rally-count: 6
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 3
+          SMASH: 2
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3073.88908
+        rating-after: 3077.09582
+    red:
+      a-uuid: 964f2b43-b8c1-4c76-b860-dd3ed53212a2
+      a-name: Rosario20
+      b-uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      b-name: Dra_goons
+      name: Rosario20 & Dra_goons
+      sets-won: 0
+    blue:
+      a-uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      a-name: EmeraldREX91
+      b-uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      b-name: sooo2486
+      name: EmeraldREX91 & sooo2486
+      sets-won: 2
+    set-scores:
+    - 0-5
+    - 2-5
+    point-progression:
+    - BBBBB
+    - BBBRBRB
+    winner: BLUE
+  '42':
+    court-id: 5
+    court-surface: HARD
+    timestamp: '2026-11-28T12:39:31.593420745Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 11
+        points: 8
+        self-errors: 1
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 5
+        rally-sum: 19
+        rally-count: 12
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 3
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 2997.90803
+        rating-after: 3001.65166
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 13
+        points: 6
+        self-errors: 3
+        serves: 9
+        faults: 5
+        double-faults: 2
+        aces: 3
+        rally-sum: 24
+        rally-count: 9
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2982.91988
+        rating-after: 2986.66351
+      95dd1a33-5ce7-463d-b49c-9cba737c940e:
+        rating-before: 3005.60073
+        rating-after: 3002.35604
+      348a0a1f-2bed-4c94-82d8-9464726c41e1:
+        rating-before: 2994.97226
+        rating-after: 2991.72757
+    red:
+      a-uuid: 95dd1a33-5ce7-463d-b49c-9cba737c940e
+      a-name: AndroidA
+      b-uuid: 348a0a1f-2bed-4c94-82d8-9464726c41e1
+      b-name: AndroidB
+      name: AndroidA & AndroidB
+      sets-won: 0
+    blue:
+      a-uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      a-name: pipis_57
+      b-uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      b-name: TYPE_NOOB
+      name: pipis_57 & TYPE_NOOB
+      sets-won: 2
+    set-scores:
+    - 7-9
+    - 2-5
+    point-progression:
+    - RBBRBBRRRBRBRBBB
+    - BRBBBRB
+    winner: BLUE
+  '46':
+    court-id: 4
+    court-surface: HARD
+    timestamp: '2026-11-28T12:43:20.277800632Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 15
+        points: 3
+        self-errors: 3
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 23
+        rally-count: 8
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 2
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 2
+          DROP: 2
+        rating-before: 3001.65166
+        rating-after: 2998.82089
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 5
+        points: 0
+        self-errors: 0
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 5
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 1
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2986.66351
+        rating-after: 2983.83274
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 10
+        points: 3
+        self-errors: 1
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 9
+        rally-count: 3
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 9
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 3017.04884
+        rating-after: 3020.42192
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 11
+        points: 7
+        self-errors: 1
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 32
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 7
+          SMASH: 2
+          LOB: 1
+          WEAK_LOB: 1
+          DROP: 0
+        rating-before: 3005.11266
+        rating-after: 3008.48574
+    red:
+      a-uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      a-name: pipis_57
+      b-uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      b-name: TYPE_NOOB
+      name: pipis_57 & TYPE_NOOB
+      sets-won: 0
+    blue:
+      a-uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      a-name: M0nJ
+      b-uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      b-name: omarupin
+      name: M0nJ & omarupin
+      sets-won: 2
+    set-scores:
+    - 0-5
+    - 3-5
+    point-progression:
+    - BBBBB
+    - RRBRBBBB
+    winner: BLUE
+  '45':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T12:44:51.182141751Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 12
+        points: 1
+        self-errors: 4
+        serves: 8
+        faults: 3
+        double-faults: 0
+        aces: 0
+        rally-sum: 56
+        rally-count: 12
+        fails:
+          whiff: 2
+          unreachable: 3
+          net: 4
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3005.12208
+        rating-after: 3002.52336
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 8
+        points: 5
+        self-errors: 0
+        serves: 5
+        faults: 2
+        double-faults: 1
+        aces: 1
+        rally-sum: 40
+        rally-count: 6
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3000.01049
+        rating-after: 3003.20953
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 25
+        points: 5
+        self-errors: 2
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 24
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 8
+          LOB: 2
+          WEAK_LOB: 2
+          DROP: 3
+        rating-before: 3077.09582
+        rating-after: 3080.29486
+      348a0a1f-2bed-4c94-82d8-9464726c41e1:
+        rating-before: 2991.72757
+        rating-after: 2989.12885
+    red:
+      a-uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      a-name: Opanku
+      b-uuid: 348a0a1f-2bed-4c94-82d8-9464726c41e1
+      b-name: AndroidB
+      name: Opanku & AndroidB
+      sets-won: 0
+    blue:
+      a-uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      a-name: EmeraldREX91
+      b-uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      b-name: sooo2486
+      name: EmeraldREX91 & sooo2486
+      sets-won: 2
+    set-scores:
+    - 0-5
+    - 4-6
+    point-progression:
+    - BBBBB
+    - RBBRRBRBBB
+    winner: BLUE
+  '47':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T12:46:17.671982621Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      964f2b43-b8c1-4c76-b860-dd3ed53212a2:
+        name: Rosario20
+        shots: 21
+        points: 5
+        self-errors: 2
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 38
+        rally-count: 13
+        fails:
+          whiff: 5
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 0
+          SMASH: 0
+          LOB: 15
+          WEAK_LOB: 6
+          DROP: 0
+        rating-before: 2993.05833
+        rating-after: 2994.93333
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 13
+        points: 7
+        self-errors: 1
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 26
+        rally-count: 11
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2969.62672
+        rating-after: 2971.50172
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 30
+        points: 10
+        self-errors: 2
+        serves: 9
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 46
+        rally-count: 15
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 1
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 12
+          SMASH: 4
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 14
+        rating-before: 3015.16193
+        rating-after: 3013.24526
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 2
+        points: 1
+        self-errors: 2
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 17
+        rally-count: 8
+        fails:
+          whiff: 4
+          unreachable: 2
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 1
+          SMASH: 1
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2997.25
+        rating-after: 2995.33333
+    red:
+      a-uuid: 964f2b43-b8c1-4c76-b860-dd3ed53212a2
+      a-name: Rosario20
+      b-uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      b-name: Dra_goons
+      name: Rosario20 & Dra_goons
+      sets-won: 2
+    blue:
+      a-uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      a-name: Alpha6000
+      b-uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      b-name: Taikin
+      name: Alpha6000 & Taikin
+      sets-won: 1
+    set-scores:
+    - 5-2
+    - 0-5
+    - 7-5
+    point-progression:
+    - BRBRRRR
+    - BBBBB
+    - BRBRBRBRBRRR
+    winner: RED
+  '50':
+    court-id: 6
+    court-surface: HARD
+    timestamp: '2026-11-28T12:51:35.082901740Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 7
+        points: 3
+        self-errors: 2
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 2
+        rally-sum: 7
+        rally-count: 8
+        fails:
+          whiff: 4
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2998.82089
+        rating-after: 2995.55282
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 8
+        points: 1
+        self-errors: 2
+        serves: 3
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 22
+        rally-count: 6
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 3
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 3
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2983.83274
+        rating-after: 2980.56467
+      964f2b43-b8c1-4c76-b860-dd3ed53212a2:
+        name: Rosario20
+        shots: 6
+        points: 4
+        self-errors: 0
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 9
+        rally-count: 6
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 0
+          SMASH: 0
+          LOB: 4
+          WEAK_LOB: 2
+          DROP: 0
+        rating-before: 2994.93333
+        rating-after: 2998.73407
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 8
+        points: 5
+        self-errors: 0
+        serves: 4
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 19
+        rally-count: 7
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2971.50172
+        rating-after: 2975.30246
+    red:
+      a-uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      a-name: pipis_57
+      b-uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      b-name: TYPE_NOOB
+      name: pipis_57 & TYPE_NOOB
+      sets-won: 0
+    blue:
+      a-uuid: 964f2b43-b8c1-4c76-b860-dd3ed53212a2
+      a-name: Rosario20
+      b-uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      b-name: Dra_goons
+      name: Rosario20 & Dra_goons
+      sets-won: 2
+    set-scores:
+    - 1-5
+    - 3-5
+    point-progression:
+    - BBBBRB
+    - BRBBRRBB
+    winner: BLUE
+  '48':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T12:54:04.281236987Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 18
+        points: 3
+        self-errors: 3
+        serves: 9
+        faults: 3
+        double-faults: 0
+        aces: 0
+        rally-sum: 40
+        rally-count: 15
+        fails:
+          whiff: 2
+          unreachable: 5
+          net: 3
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 16
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3002.52336
+        rating-after: 3000.45555
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 21
+        points: 10
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 4
+        rally-sum: 40
+        rally-count: 14
+        fails:
+          whiff: 2
+          unreachable: 2
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 1
+          LOB: 5
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3020.42192
+        rating-after: 3022.53528
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 19
+        points: 2
+        self-errors: 4
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 39
+        rally-count: 8
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 1
+          out: 4
+          double_fault: 0
+        kinds:
+          STRAIGHT: 13
+          SMASH: 2
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 3008.48574
+        rating-after: 3010.5991
+      348a0a1f-2bed-4c94-82d8-9464726c41e1:
+        rating-before: 2989.12885
+        rating-after: 2987.06104
+    red:
+      a-uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      a-name: Opanku
+      b-uuid: 348a0a1f-2bed-4c94-82d8-9464726c41e1
+      b-name: AndroidB
+      name: Opanku & AndroidB
+      sets-won: 1
+    blue:
+      a-uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      a-name: M0nJ
+      b-uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      b-name: omarupin
+      name: M0nJ & omarupin
+      sets-won: 2
+    set-scores:
+    - 5-2
+    - 2-5
+    - 3-5
+    point-progression:
+    - RRRBRBR
+    - BRRBBBB
+    - BBRRBBRB
+    winner: BLUE
+  '49':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T12:56:59.725876979Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 23
+        points: 6
+        self-errors: 0
+        serves: 11
+        faults: 2
+        double-faults: 0
+        aces: 1
+        rally-sum: 39
+        rally-count: 12
+        fails:
+          whiff: 2
+          unreachable: 4
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 14
+          SMASH: 1
+          LOB: 8
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3003.20953
+        rating-after: 3001.1262
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 48
+        points: 10
+        self-errors: 8
+        serves: 11
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 105
+        rally-count: 23
+        fails:
+          whiff: 3
+          unreachable: 2
+          net: 2
+          out: 6
+          double_fault: 0
+        kinds:
+          STRAIGHT: 24
+          SMASH: 6
+          LOB: 9
+          WEAK_LOB: 5
+          DROP: 4
+        rating-before: 3080.29486
+        rating-after: 3078.21153
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 68
+        points: 18
+        self-errors: 7
+        serves: 11
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 136
+        rally-count: 31
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 1
+          out: 7
+          double_fault: 0
+        kinds:
+          STRAIGHT: 20
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 46
+        rating-before: 3013.24526
+        rating-after: 3015.37026
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 9
+        points: 1
+        self-errors: 2
+        serves: 12
+        faults: 3
+        double-faults: 0
+        aces: 0
+        rally-sum: 9
+        rally-count: 5
+        fails:
+          whiff: 0
+          unreachable: 3
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 2
+          SMASH: 5
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2995.33333
+        rating-after: 2997.45833
+    red:
+      a-uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      a-name: EmeraldREX91
+      b-uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      b-name: sooo2486
+      name: EmeraldREX91 & sooo2486
+      sets-won: 1
+    blue:
+      a-uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      a-name: Alpha6000
+      b-uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      b-name: Taikin
+      name: Alpha6000 & Taikin
+      sets-won: 2
+    set-scores:
+    - 9-7
+    - 3-5
+    - 5-7
+    point-progression:
+    - BBBRBRRRRBBRRBRR
+    - RBBBRRBB
+    - RRRBBRBBBRBB
+    winner: BLUE
+  '53':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T13:02:26.078490239Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 6
+        points: 6
+        self-errors: 0
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 4
+        rally-sum: 12
+        rally-count: 9
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3001.1262
+        rating-after: 3003.68266
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 12
+        points: 6
+        self-errors: 2
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 24
+        rally-count: 10
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 1
+          DROP: 3
+        rating-before: 3078.21153
+        rating-after: 3080.76799
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 9
+        points: 3
+        self-errors: 2
+        serves: 8
+        faults: 3
+        double-faults: 1
+        aces: 1
+        rally-sum: 18
+        rally-count: 12
+        fails:
+          whiff: 3
+          unreachable: 3
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 1
+          DROP: 3
+        rating-before: 2995.55282
+        rating-after: 2993.31087
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 10
+        points: 3
+        self-errors: 3
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 7
+        fails:
+          whiff: 1
+          unreachable: 1
+          net: 0
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 2
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2980.56467
+        rating-after: 2978.32272
+    red:
+      a-uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      a-name: EmeraldREX91
+      b-uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      b-name: sooo2486
+      name: EmeraldREX91 & sooo2486
+      sets-won: 2
+    blue:
+      a-uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      a-name: pipis_57
+      b-uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      b-name: TYPE_NOOB
+      name: pipis_57 & TYPE_NOOB
+      sets-won: 1
+    set-scores:
+    - 4-6
+    - 5-1
+    - 5-0
+    point-progression:
+    - RBBRRBBRBB
+    - BRRRRR
+    - RRRRR
+    winner: RED
+  '51':
+    court-id: 3
+    court-surface: HARD
+    timestamp: '2026-11-28T13:04:10.179625453Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 18
+        points: 4
+        self-errors: 4
+        serves: 7
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 51
+        rally-count: 15
+        fails:
+          whiff: 1
+          unreachable: 4
+          net: 3
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 18
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3000.45555
+        rating-after: 3002.33055
+      348a0a1f-2bed-4c94-82d8-9464726c41e1:
+        shots: 0
+        points: 0
+        self-errors: 0
+        serves: 0
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 0
+        rally-count: 0
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 0
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2987.06104
+        rating-after: 2988.93604
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 36
+        points: 10
+        self-errors: 0
+        serves: 8
+        faults: 2
+        double-faults: 0
+        aces: 0
+        rally-sum: 67
+        rally-count: 16
+        fails:
+          whiff: 3
+          unreachable: 0
+          net: 0
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 10
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 26
+        rating-before: 3015.37026
+        rating-after: 3013.45359
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 10
+        points: 1
+        self-errors: 3
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 22
+        rally-count: 6
+        fails:
+          whiff: 2
+          unreachable: 3
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 3
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 2997.45833
+        rating-after: 2995.54166
+    red:
+      a-uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      a-name: Opanku
+      b-uuid: 348a0a1f-2bed-4c94-82d8-9464726c41e1
+      b-name: AndroidB
+      name: Opanku & AndroidB
+      sets-won: 2
+    blue:
+      a-uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      a-name: Alpha6000
+      b-uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      b-name: Taikin
+      name: Alpha6000 & Taikin
+      sets-won: 1
+    set-scores:
+    - 5-3
+    - 1-5
+    - 5-3
+    point-progression:
+    - BRRRBRBR
+    - BBBRBB
+    - BRBRBRRR
+    winner: RED
+  '52':
+    court-id: 7
+    court-surface: HARD
+    timestamp: '2026-11-28T13:06:13.979092138Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 41
+        points: 10
+        self-errors: 4
+        serves: 8
+        faults: 0
+        double-faults: 0
+        aces: 1
+        rally-sum: 44
+        rally-count: 13
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 30
+          SMASH: 6
+          LOB: 5
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3022.53528
+        rating-after: 3024.64181
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 27
+        points: 6
+        self-errors: 7
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 85
+        rally-count: 17
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 3
+          out: 7
+          double_fault: 0
+        kinds:
+          STRAIGHT: 14
+          SMASH: 10
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 2
+        rating-before: 3010.5991
+        rating-after: 3012.70563
+      964f2b43-b8c1-4c76-b860-dd3ed53212a2:
+        name: Rosario20
+        shots: 38
+        points: 8
+        self-errors: 0
+        serves: 9
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 66
+        rally-count: 15
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 0
+          SMASH: 0
+          LOB: 13
+          WEAK_LOB: 25
+          DROP: 0
+        rating-before: 2998.73407
+        rating-after: 2996.67536
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 25
+        points: 5
+        self-errors: 6
+        serves: 8
+        faults: 1
+        double-faults: 0
+        aces: 3
+        rally-sum: 62
+        rally-count: 14
+        fails:
+          whiff: 5
+          unreachable: 3
+          net: 0
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 1
+          LOB: 8
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 2975.30246
+        rating-after: 2973.24375
+    red:
+      a-uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      a-name: M0nJ
+      b-uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      b-name: omarupin
+      name: M0nJ & omarupin
+      sets-won: 2
+    blue:
+      a-uuid: 964f2b43-b8c1-4c76-b860-dd3ed53212a2
+      a-name: Rosario20
+      b-uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      b-name: Dra_goons
+      name: Rosario20 & Dra_goons
+      sets-won: 1
+    set-scores:
+    - 8-6
+    - 3-5
+    - 5-3
+    point-progression:
+    - RBRBBRRBBRRBRR
+    - BBBRRRBB
+    - RBBRRRBR
+    winner: RED
+  '55':
+    court-id: 2
+    court-surface: HARD
+    timestamp: '2026-11-28T13:10:13.082461311Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d:
+        name: Alpha6000
+        shots: 10
+        points: 7
+        self-errors: 0
+        serves: 5
+        faults: 1
+        double-faults: 0
+        aces: 2
+        rally-sum: 15
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 5
+        rating-before: 3013.45359
+        rating-after: 3017.20359
+      0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c:
+        name: Taikin
+        shots: 4
+        points: 3
+        self-errors: 0
+        serves: 3
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 9
+        rally-count: 4
+        fails:
+          whiff: 1
+          unreachable: 0
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 2
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2995.54166
+        rating-after: 2999.29166
+      e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2:
+        name: pipis_57
+        shots: 6
+        points: 1
+        self-errors: 1
+        serves: 4
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 6
+        rally-count: 4
+        fails:
+          whiff: 1
+          unreachable: 2
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 5
+          SMASH: 0
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 1
+        rating-before: 2993.31087
+        rating-after: 2990.1442
+      a05039e7-6d63-4a0f-aa3d-883bce8100b7:
+        name: TYPE_NOOB
+        shots: 6
+        points: 0
+        self-errors: 3
+        serves: 2
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 18
+        rally-count: 7
+        fails:
+          whiff: 2
+          unreachable: 1
+          net: 3
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 4
+          SMASH: 1
+          LOB: 1
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2978.32272
+        rating-after: 2975.15605
+    red:
+      a-uuid: 6b5f025b-2ae6-4f6b-85c2-8feefb86ce0d
+      a-name: Alpha6000
+      b-uuid: 0a7e46dc-5380-4a5b-9ca0-a763ef5fcb4c
+      b-name: Taikin
+      name: Alpha6000 & Taikin
+      sets-won: 2
+    blue:
+      a-uuid: e390b7c8-e4a1-4a67-8c0d-b48e025c9ea2
+      a-name: pipis_57
+      b-uuid: a05039e7-6d63-4a0f-aa3d-883bce8100b7
+      b-name: TYPE_NOOB
+      name: pipis_57 & TYPE_NOOB
+      sets-won: 0
+    set-scores:
+    - 5-0
+    - 5-1
+    point-progression:
+    - RRRRR
+    - RRRBRR
+    winner: RED
+  '54':
+    court-id: 7
+    court-surface: HARD
+    timestamp: '2026-11-28T13:11:32.531670578Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      75350b8d-1eab-458f-ac87-145322dfa917:
+        name: Opanku
+        shots: 9
+        points: 3
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 51
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 1
+          net: 2
+          out: 1
+          double_fault: 0
+        kinds:
+          STRAIGHT: 6
+          SMASH: 3
+          LOB: 0
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3002.33055
+        rating-after: 3005.63217
+      964f2b43-b8c1-4c76-b860-dd3ed53212a2:
+        name: Rosario20
+        shots: 31
+        points: 2
+        self-errors: 1
+        serves: 4
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 51
+        rally-count: 7
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 3
+          out: 2
+          double_fault: 0
+        kinds:
+          STRAIGHT: 0
+          SMASH: 0
+          LOB: 5
+          WEAK_LOB: 26
+          DROP: 0
+        rating-before: 2996.67536
+        rating-after: 2993.85654
+      5204f9ee-0f9f-43d0-9635-09b0083a61b2:
+        name: Dra_goons
+        shots: 19
+        points: 1
+        self-errors: 4
+        serves: 4
+        faults: 1
+        double-faults: 0
+        aces: 1
+        rally-sum: 49
+        rally-count: 6
+        fails:
+          whiff: 4
+          unreachable: 1
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 17
+          SMASH: 0
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 2973.24375
+        rating-after: 2970.42493
+      348a0a1f-2bed-4c94-82d8-9464726c41e1:
+        rating-before: 2988.93604
+        rating-after: 2992.23766
+    red:
+      a-uuid: 75350b8d-1eab-458f-ac87-145322dfa917
+      a-name: Opanku
+      b-uuid: 348a0a1f-2bed-4c94-82d8-9464726c41e1
+      b-name: AndroidB
+      name: Opanku & AndroidB
+      sets-won: 2
+    blue:
+      a-uuid: 964f2b43-b8c1-4c76-b860-dd3ed53212a2
+      a-name: Rosario20
+      b-uuid: 5204f9ee-0f9f-43d0-9635-09b0083a61b2
+      b-name: Dra_goons
+      name: Rosario20 & Dra_goons
+      sets-won: 0
+    set-scores:
+    - 5-1
+    - 5-3
+    point-progression:
+    - RRRBRR
+    - BRBRRRBR
+    winner: RED
+  '56':
+    court-id: 9
+    court-surface: OMNI
+    timestamp: '2026-11-28T13:14:18.328201019Z'
+    status: COMPLETED
+    points-to-win-set: 5
+    sets-to-win-match: 2
+    deuce: true
+    league-id: '2026112801'
+    per-player:
+      14ea66bf-bb82-4a0c-9bd2-bcf89b876049:
+        name: M0nJ
+        shots: 32
+        points: 4
+        self-errors: 4
+        serves: 7
+        faults: 2
+        double-faults: 1
+        aces: 0
+        rally-sum: 46
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 4
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 18
+          SMASH: 6
+          LOB: 8
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3024.64181
+        rating-after: 3021.94103
+      634e1202-bfeb-4b78-a56b-d6599020f171:
+        name: omarupin
+        shots: 15
+        points: 3
+        self-errors: 1
+        serves: 6
+        faults: 1
+        double-faults: 0
+        aces: 0
+        rally-sum: 47
+        rally-count: 10
+        fails:
+          whiff: 2
+          unreachable: 0
+          net: 0
+          out: 5
+          double_fault: 0
+        kinds:
+          STRAIGHT: 8
+          SMASH: 2
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 3
+        rating-before: 3012.70563
+        rating-after: 3010.00485
+      c18ae830-96ab-477e-a81a-450c87b8eabc:
+        name: EmeraldREX91
+        shots: 17
+        points: 3
+        self-errors: 1
+        serves: 6
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 34
+        rally-count: 6
+        fails:
+          whiff: 0
+          unreachable: 3
+          net: 0
+          out: 0
+          double_fault: 0
+        kinds:
+          STRAIGHT: 11
+          SMASH: 1
+          LOB: 5
+          WEAK_LOB: 0
+          DROP: 0
+        rating-before: 3003.68266
+        rating-after: 3006.89574
+      c755d081-1374-4cf4-9801-b7e1ab19d947:
+        name: sooo2486
+        shots: 30
+        points: 9
+        self-errors: 4
+        serves: 5
+        faults: 0
+        double-faults: 0
+        aces: 0
+        rally-sum: 55
+        rally-count: 14
+        fails:
+          whiff: 0
+          unreachable: 0
+          net: 2
+          out: 3
+          double_fault: 0
+        kinds:
+          STRAIGHT: 15
+          SMASH: 10
+          LOB: 2
+          WEAK_LOB: 0
+          DROP: 3
+        rating-before: 3080.76799
+        rating-after: 3083.98107
+    red:
+      a-uuid: 14ea66bf-bb82-4a0c-9bd2-bcf89b876049
+      a-name: M0nJ
+      b-uuid: 634e1202-bfeb-4b78-a56b-d6599020f171
+      b-name: omarupin
+      name: M0nJ & omarupin
+      sets-won: 0
+    blue:
+      a-uuid: c18ae830-96ab-477e-a81a-450c87b8eabc
+      a-name: EmeraldREX91
+      b-uuid: c755d081-1374-4cf4-9801-b7e1ab19d947
+      b-name: sooo2486
+      name: EmeraldREX91 & sooo2486
+      sets-won: 2
+    set-scores:
+    - 7-9
+    - 1-5
+    point-progression:
+    - RRRRBBBBBRBRRBBB
+    - BBBBRB
+    winner: BLUE
